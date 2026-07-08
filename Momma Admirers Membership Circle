@@ -1,0 +1,42 @@
+<section id="membership">
+    <h2>Momoa Admirers Membership Circle</h2>
+
+    <p>
+        Join our independent fan community and receive a digital membership card
+        after your membership payment has been confirmed.
+    </p>
+
+    <div class="card">
+        <h3>Membership Options</h3>
+
+        <p>VIP Membership Card — $400</p>
+        <p>Premium Membership Card — $600</p>
+        <p>Elite Membership Card — $800</p>
+        <p>Exclusive Membership Card — $1000</p>
+
+        <button onclick="showPayment()">
+            Purchase Membership
+        </button>
+    </div>
+</section>
+
+<section id="payment" class="hidden">
+    <h2>Bitcoin Payment</h2>
+
+    <p>
+        Send your Bitcoin payment to the wallet address below:
+    </p>
+
+    <div class="wallet">
+        bc1qd83l6gywdangvlgjjre6ahh35u6g7n5895f856
+    </div>
+
+    <p>
+        After your payment has been successfully confirmed,
+        your membership card will be issued according to the selected plan.
+    </p>
+</section>
+<p>
+This is an independent fan community created for supporters and admirers.
+It is not an official website or representation of Jason Momoa.
+</p>
